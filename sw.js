@@ -1,3 +1,4 @@
+// MNX182 — online-first, adjustable watermark
 // Online-first PWA: never cache personal data, API requests or app HTML.
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
